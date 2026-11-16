@@ -48,7 +48,7 @@ highlight_name: true
 
 <div style="display:flex; gap:2rem; align-items:center; flex-wrap:wrap; margin-top:1rem; margin-bottom:3rem;">
   <div style="flex:1; min-width:200px;">
-    <a href="https://www.waterstones.com/book/the-anxious-brain/oliver-robinson/9780349447612" target="_blank" rel="noopener noreferrer">
+    <a href="https://www.littlebrown.co.uk/titles/oliver-robinson/the-anxious-brain/9780349447612/" target="_blank" rel="noopener noreferrer">
       <img src="/9780349447612.jpg" alt="The Anxious Brain book cover" style="width:100%; max-width:250px; border-radius:8px;">
     </a>
   </div>
