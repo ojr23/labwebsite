@@ -32,7 +32,7 @@ social:
     icon_pack: fas
     link: https://scholar.google.com/citations?hl=en&user=d0zu1QEAAAAJ&view_op=list_works&sortby=pubdate
 
-email: 'o.robinson@ucl.ac.uk'
+email: 'o.robinson@ucl.ac.uk / oliver.j.robinson@gmail.com'
 highlight_name: true
 ---
 
