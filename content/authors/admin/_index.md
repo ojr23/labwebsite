@@ -43,7 +43,7 @@ highlight_name: true
 </p> 
 
 <p style="text-align:center; margin:1.5rem 0;">
-  <a href="/join/" style="display:inline-block; padding:0.75rem 1.75rem; background:#3f51b5; color:#fff; border-radius:8px; font-weight:600; text-decoration:none;">Suffer from anxiety - please click here before emailing →</a>
+<a href="/anxiety/" style="display:inline-block; padding:0.75rem 1.75rem; background:#3f51b5; color:#fff; border-radius:8px; font-weight:600; text-decoration:none;">Suffer from anxiety? Please click here before emailing →</a>
 </p>  
 
 <p style="text-align:left;">You can find his most recent scientific papers below or an exhaustive list on <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Robinson+OJ+OR+10.1093%2Fscan%2Fnsw088+NOT+%22Curtin+University%22+NOT+%22Pregnancy%22+NOT+%22duck%22+NOT+%22turtle%22+NOT+%22Cornell%22+NOT+%22SNAP%22+NOT+%22Robinson+OJK%22+NOT+%22Imperial%22&sort=date" target="_blank" rel="noopener noreferrer">Pubmed</a>, <a href="https://scholar.google.com/citations?hl=en&user=d0zu1QEAAAAJ&view_op=list_works&sortby=pubdate" target="_blank" rel="noopener noreferrer">Google</a>, or <a href="https://profiles.ucl.ac.uk/40163-oliver-robinson" target="_blank" rel="noopener noreferrer">UCL.</a> You can find  a UCL Podcast about his work <a href="https://www.youtube.com/watch?v=Yu2NCar2bJM" target="_blank" rel="noopener noreferrer">here</a>. For open science materials see Github, OSF, figshare and neurovault.</p>
